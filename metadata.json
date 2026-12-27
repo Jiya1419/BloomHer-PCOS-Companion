@@ -1,0 +1,6 @@
+{
+  "name": "BloomHer",
+  "description": "A premium, calming wellness and cycle companion for women managing PCOS/PCOD, featuring AI-guided nutrition, habit tracking, and insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

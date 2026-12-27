@@ -1,0 +1,8 @@
+{
+  "apiKey": "mock-api-key-bloomher-123",
+  "authDomain": "bloomher-mock.firebaseapp.com",
+  "projectId": "bloomher-mock",
+  "storageBucket": "bloomher-mock.appspot.com",
+  "messagingSenderId": "123456789",
+  "appId": "1:123456789:web:abcdef"
+}

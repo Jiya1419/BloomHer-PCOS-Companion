@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-bloom-pink-light: #FFF0F5;
+  --color-bloom-pink: #FFD1DC;
+  --color-bloom-pink-dark: #DB5A8A;
+  --color-bloom-lavender-light: #FCF8FF;
+  --color-bloom-lavender: #F3F0F8;
+  --color-bloom-lavender-dark: #B19CD9;
+  --color-bloom-purple-light: #F9F7FF;
+  --color-bloom-purple: #F0E6FF;
+  --color-bloom-purple-dark: #937DC2;
+  --color-bloom-charcoal: #4A3D55;
+}
+
+/* Custom scrollbars and styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #F0E6FF;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B19CD9;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FCF8FF;
+  color: #4A3D55;
+}
+
+
